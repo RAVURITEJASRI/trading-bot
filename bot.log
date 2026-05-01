@@ -1,0 +1,4 @@
+2026-05-01 19:08:19,824 - INFO - Placing order: BTCUSDT, BUY, MARKET, 0.001, None
+2026-05-01 19:08:21,336 - ERROR - Error placing order: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-05-01 19:08:35,297 - INFO - Placing order: BTCUSDT, SELL, LIMIT, 0.001, 60000.0
+2026-05-01 19:08:35,698 - ERROR - Error placing order: APIError(code=-2015): Invalid API-key, IP, or permissions for action
