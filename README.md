@@ -1,3 +1,4 @@
+ HEAD
 # Binance Futures Testnet Trading Bot
 
 A simple Python-based CLI trading bot that places **MARKET** and **LIMIT** orders on the Binance Futures **Testnet (USDT-M)**.
@@ -181,3 +182,7 @@ python-dotenv
 This project is for evaluation purposes only.
 
 ---
+=======
+# trading-bot
+This project is for evaluation purposes only
+ 4a940b43fc4aee6c561ce4d7f71e497d66904f32
